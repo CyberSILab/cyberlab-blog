@@ -170,6 +170,22 @@ img.avatar { object-fit: cover }
 .prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; background: #EEF2F8; border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere }
 .prose pre code { background: none; padding: 0; font-size: inherit }
 .prose img, .prose video { display: block; height: auto; margin: 6px auto 16px; border-radius: 8px }
+/* 文章里的插图，不要跟导航图标一起被收成线框 */
+.prose svg {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin: 10px auto 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  fill: unset;
+  stroke: unset;
+  stroke-width: unset;
+  stroke-linecap: unset;
+  stroke-linejoin: unset;
+}
 .prose iframe { display: block; width: 100%; aspect-ratio: 16/9; height: auto; margin: 6px auto 16px; border: 0; border-radius: 8px }
 .prose table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 0 0 14px; font-size: 13.5px; -webkit-overflow-scrolling: touch }
 .prose th, .prose td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; white-space: nowrap }
