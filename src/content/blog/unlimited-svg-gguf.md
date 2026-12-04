@@ -4,6 +4,7 @@ pubDate: 2026-12-02
 tags: ['本地部署', 'SVG', 'llamacpp', '量化']
 cover:
   lines: ['Unlimited-SVG', '图片 → SVG']
+  image: 'https://pub-91f72e336e484acc9cc9544023ba0139.r2.dev/2026/12/41c019878421140daa02f7fdfb5eee05.webp'
   cls: c5
   sub: '4GB 显存 · 本地运行'
 ---
